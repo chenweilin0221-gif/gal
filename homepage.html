@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Title About The Service</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       1. HERO / HEADER
+       ============================================================ -->
+  <header class="hero" role="banner">
+
+    <!-- Title box – top-left -->
+    <div class="hero__title-box">
+      <h1 class="hero__title">Boat Studio</h1>
+    </div>
+
+    <!-- Background-image placeholder -->
+    <div class="hero__bg-image" aria-label="Background image placeholder">
+      <img src="image/Gemini_Generated_Image_6p3m3c6p3m3c6p3m.png" alt="Background image" />
+    </div>
+
+    <!-- Primary navigation – bottom of hero -->
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <ul class="primary-nav__list">
+        <li><a href="homepage.html" class="primary-nav__link">Home</a></li>
+        <li><a href="aboutus.html" class="primary-nav__link">About Us</a></li>
+        <li><a href="services.html" class="primary-nav__link">Services</a></li>
+        <li><a href="contact.html" class="primary-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- ============================================================
+       2. MAIN CONTENT – two-column layout
+       ============================================================ -->
+  <main class="main-content" id="main">
+
+    <!-- Left column -->
+    <section class="main-content__primary" aria-labelledby="para-heading">
+
+      <!-- Paragraph block -->
+      <div class="paragraph-block">
+        <h2 class="paragraph-block__heading" id="para-heading" style="color: aliceblue;">Welcome to Boat Studio</h2>
+        <div class="paragraph-block__lines" aria-hidden="true">
+          <P style="color:aliceblue">We believe creativity isn’t a rare talent—it’s a muscle waiting to be trained. From mastering foundational techniques to exploring avant-garde mediums, we are ready to teach you everything we know. Bring your curiosity; we will handle the rest. Let’s create something extraordinary together.</P>
+        </div>
+      </div>
+
+      <!-- Slider / carousel -->
+      <div class="slider" role="region" aria-label="Image slider" id="imageSlider">
+        <!-- Hidden radio buttons for slide selection -->
+        <input type="radio" id="slide-1" class="slider__radio" name="slide" checked />
+        <input type="radio" id="slide-2" class="slider__radio" name="slide" />
+        <input type="radio" id="slide-3" class="slider__radio" name="slide" />
+
+        <!-- Image container -->
+        <div class="slider__viewport">
+          <div class="slider__track">
+            <div class="slider__slide">
+              <img src="image/tfdtd.jpg" alt="Slide 1" />
+            </div>
+            <div class="slider__slide">
+              <img src="image/wafsafw.jpg" alt="Slide 2" />
+            </div>
+            <div class="slider__slide slider__slide--small">
+              <img src="image/wfa.jpg" alt="Slide 3" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination dots -->
+        <div class="slider__dots" role="tablist" aria-label="Slider pagination">
+          <label for="slide-1" class="slider__dot slider__dot--1" role="tab" aria-label="Slide 1"></label>
+          <label for="slide-2" class="slider__dot slider__dot--2" role="tab" aria-label="Slide 2"></label>
+          <label for="slide-3" class="slider__dot slider__dot--3" role="tab" aria-label="Slide 3"></label>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Right column / sidebar -->
+    <aside class="main-content__sidebar" aria-label="Sidebar">
+
+      <!-- Logo placeholder -->
+      <div class="media-placeholder media-placeholder--logo" aria-label="Logo placeholder">
+        <img src="image/Gemini_Generated_Image_w098q1w098q1w098.png" alt="Logo placeholder" />
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- ============================================================
+       3. DESCRIPTION BAND
+       ============================================================ -->
+  <section class="description-band" aria-label="Description">
+    <p class="description-band__text">
+      these are our students' works. We are proud of their creativity and dedication to learning. Each piece reflects their unique artistic journey and the skills they've honed at Boat Studio. We invite you to explore their portfolios and see how they've set sail on their creative voyages with us.
+    </p>
+  </section>
+
+  <!-- ============================================================
+       4. FEATURE GRID  (5-column)
+       ============================================================ -->
+  <section class="feature-grid" aria-label="Feature navigation">
+    <div class="feature-grid__inner">
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">About Us</h3>
+        <p class="feature-col__desc">At Boat Studio, we teach digital art because creativity shouldn’t drift away in a busy world. We break down complex digital tools into simple techniques, helping you overcome the blank canvas. Whether a beginner or a pro, we are your crew—keeping your skills sharp and your passion afloat. Welcome aboard!</p>
+      </div>
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">Services</h3>
+        <p class="feature-col__desc">Boat Studio sets your digital art skills in motion. We offer expert-led courses in character illustration, concept art, and 2D/3D animation. From mastering fundamental sketching to bringing your stories to life frame-by-frame, our hands-on classes are designed for all levels. Navigate your creative journey with us!</p>
+      </div>
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">Contact</h3>
+        <p class="feature-col__desc">Ready to launch your creative journey? Connect with Boat Studio today! Visit our website at boatstudio.com, email us at hello@boatstudio.com, or drop by our studio space. You can also message us on social media @BoatStudio. Secure your spot on deck and start creating with us!</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <span class="site-footer__copy">Boat Studio @ 2009</span>
+      <a href="mailto:hello@boatstudio.com" class="site-footer__contact">hello@boatstudio.com</a>
+      <span class="site-footer__powered">Powered by boat</span>
+    </div>
+  </footer>
+
+</body>
+</html>

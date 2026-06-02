@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Title About The Service</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       1. HERO / HEADER
+       ============================================================ -->
+  <header class="hero" role="banner">
+
+    <!-- Title box – top-left -->
+    <div class="hero__title-box">
+      <h1 class="hero__title">Our Services</h1>
+    </div>
+
+    <!-- Background-image placeholder -->
+    <div class="hero__bg-image" aria-label="Background image placeholder">
+      <img src="image/Gemini_Generated_Image_6p3m3c6p3m3c6p3m.png" alt="Background image" />
+    </div>
+
+    <!-- Primary navigation – bottom of hero -->
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <ul class="primary-nav__list">
+        <li><a href="homepage.html" class="primary-nav__link">Home</a></li>
+        <li><a href="aboutus.html" class="primary-nav__link">About Us</a></li>
+        <li><a href="services.html" class="primary-nav__link">Services</a></li>
+        <li><a href="contact.html" class="primary-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- ============================================================
+       2. MAIN CONTENT – two-column layout
+       ============================================================ -->
+  <main class="main-content" id="main">
+
+    <!-- Left column -->
+    <section class="main-content__primary" aria-labelledby="para-heading">
+
+      <!-- Paragraph block -->
+      <div class="paragraph-block">
+        <h2 class="paragraph-block__heading" id="para-heading">Our Services</h2>
+        <p class="paragraph-block__text">Chart your course. Master your craft. At Boat Studio, we don't believe in one-size-fits-all education.</p>
+        <p class="paragraph-block__text">Whether you want to learn the fundamentals at your own pace, dive into an intensive career-ready bootcamp, or receive direct 1-on-1 feedback from industry pros, we have a program tailored to your goals.</p>
+      </div>
+
+      <!-- Slider / carousel -->
+      <div class="slider" role="region" aria-label="Image slider" id="imageSlider">
+        <!-- Hidden radio buttons for slide selection -->
+        <input type="radio" id="slide-1" class="slider__radio" name="slide" checked />
+        <input type="radio" id="slide-2" class="slider__radio" name="slide" />
+        <input type="radio" id="slide-3" class="slider__radio" name="slide" />
+        <input type="radio" id="slide-4" class="slider__radio" name="slide" />
+        <input type="radio" id="slide-5" class="slider__radio" name="slide" />
+        <input type="radio" id="slide-6" class="slider__radio" name="slide" />
+
+        <!-- Image container -->
+        <div class="slider__viewport">
+          <div class="slider__track">
+            <div class="slider__slide">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2 (1).png" alt="Slide 1" />
+            </div>
+            <div class="slider__slide">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2 (2).png" alt="Slide 2" />
+            </div>
+            <div class="slider__slide slider__slide--small">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2 (3).png" alt="Slide 3" />
+            </div>
+            <div class="slider__slide">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2 (4).png" alt="Slide 4" />
+            </div>
+            <div class="slider__slide">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2 (5).png" alt="Slide 5" />
+            </div>
+            <div class="slider__slide slider__slide--small">
+              <img src="image/Gemini_Generated_Image_8ji2528ji2528ji2.png" alt="Slide 6" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination dots -->
+        <div class="slider__dots" role="tablist" aria-label="Slider pagination">
+          <label for="slide-1" class="slider__dot slider__dot--1" role="tab" aria-label="Slide 1"></label>
+          <label for="slide-2" class="slider__dot slider__dot--2" role="tab" aria-label="Slide 2"></label>
+          <label for="slide-3" class="slider__dot slider__dot--3" role="tab" aria-label="Slide 3"></label>
+          <label for="slide-4" class="slider__dot slider__dot--4" role="tab" aria-label="Slide 4"></label>
+          <label for="slide-5" class="slider__dot slider__dot--5" role="tab" aria-label="Slide 5"></label>
+          <label for="slide-6" class="slider__dot slider__dot--6" role="tab" aria-label="Slide 6"></label>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Right column / sidebar -->
+    <aside class="main-content__sidebar" aria-label="Sidebar">
+
+      <!-- Logo placeholder -->
+      <div class="media-placeholder media-placeholder--logo" aria-label="Logo placeholder">
+        <img src="image/Gemini_Generated_Image_w098q1w098q1w098.png" alt="Logo placeholder" />
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- ============================================================
+       3. DESCRIPTION BAND
+       ============================================================ -->
+  <section class="description-band" aria-label="Description">
+    <h2 class="description-band__heading">Frequently Asked Questions</h2>
+    <p class="description-band__text">Do I need a high-end drawing tablet to start? Not at all! For our beginner courses, an entry-level pen tablet or an iPad with Procreate is perfectly fine. For our advanced bootcamps, we recommend a display tablet (like a Wacom Cintiq or Huion Kamvas) and a computer capable of running Adobe Photoshop smoothly.</p>
+    <p class="description-band__text">Are there any hidden fees or software costs? The program cost only covers tuition and studio materials. Students are responsible for acquiring their own software licenses (e.g., Adobe Creative Cloud, Clip Studio Paint), though we do offer student discount codes for select partners upon enrollment.</p>
+  </section>
+
+  <!-- ============================================================
+       4. FEATURE GRID  (5-column)
+       ============================================================ -->
+  <section class="feature-grid" aria-label="Feature navigation">
+    <div class="feature-grid__inner">
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">On-Demand Learning (Self-Paced Courses)</h3>
+        <p class="feature-col__desc">Perfect for hobbyists, beginners, or busy professionals who want to learn at their own speed.</p>
+        <p class="feature-col__desc">Get lifetime access to our premium library of high-definition video tutorials, project files, and brush packs.</p>
+        <p class="feature-col__desc"><strong>What’s Included:</strong> Pre-recorded lecture modules covering Foundations, Character Design, Environment Art, or UI/UX.</p>
+        <p class="feature-col__desc">Downloadable source files, reference packs, and custom brush sets.</p>
+        <p class="feature-col__desc">Access to our private Discord student community.</p>
+        <p class="feature-col__desc"><strong>Software Covered:</strong> Procreate, Photoshop, or Clip Studio Paint (depending on the course).</p>
+        <p class="feature-col__desc"><strong>Cost:</strong> $149 – $299 per course (one-time payment).</p>
+      </div>
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">Structured Bootcamps (12-Week Intensive)</h3>
+        <p class="feature-col__desc">Designed for aspiring professionals looking to build a studio-ready portfolio.</p>
+        <p class="feature-col__desc">These live, cohort-based programs combine rigorous technical training with real-world industry deadlines.</p>
+        <p class="feature-col__desc"><strong>What’s Included:</strong> Weekly live-streamed lectures and interactive Q&A sessions.</p>
+        <p class="feature-col__desc">Weekly homework assignments with personalized video critiques from instructors.</p>
+        <p class="feature-col__desc">Capstone portfolio project review by a guest industry art director.</p>
+        <p class="feature-col__desc"><strong>Tracks Available:</strong> Concept Art for Games, Digital Illustration, or 2D Animation.</p>
+        <p class="feature-col__desc"><strong>Cost:</strong> $1,499 per bootcamp (flexible payment plans available at $400/month).</p>
+      </div>
+
+      <div class="feature-col">
+        <h3 class="feature-col__heading">1-on-1 Mentorship (Premium Acceleration)</h3>
+        <p class="feature-col__desc">The ultimate personalized learning experience.</p>
+        <p class="feature-col__desc">Work directly with a veteran digital artist to smash through creative blocks, refine your personal style, or prep for a major job interview.</p>
+        <p class="feature-col__desc"><strong>What’s Included:</strong> Four 60-minute live video consultations per month.</p>
+        <p class="feature-col__desc">Deep-dive, over-the-shoulder paint-overs and portfolio reviews.</p>
+        <p class="feature-col__desc">Tailored curriculum built entirely around your specific career goals.</p>
+        <p class="feature-col__desc">Direct messaging access to your mentor for daily guidance.</p>
+        <p class="feature-col__desc"><strong>Cost:</strong> $550 per month (3-month minimum commitment recommended).</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <span class="site-footer__copy">Boat Studio @ 2009</span>
+      <a href="mailto:hello@boatstudio.com" class="site-footer__contact">hello@boatstudio.com</a>
+      <span class="site-footer__powered">Powered by boat</span>
+    </div>
+  </footer>
+
+</body>
+</html>
